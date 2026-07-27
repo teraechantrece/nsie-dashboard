@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import {
   LayoutDashboard,
-  FileText,
   ShieldCheck,
   GitBranch,
   BarChart3,
@@ -10,17 +9,16 @@ import {
   MessageSquare,
   HelpCircle,
   Settings,
-  Headphones,
+  Heart,
   ChevronRight,
-  Shield,
+  Cross,
 } from 'lucide-react';
 
 const navItems = [
   { icon: LayoutDashboard, label: 'Overview', active: true },
-  { icon: FileText, label: 'Evidence Ledger' },
+  { icon: GitBranch, label: '7 Income Streams' },
+  { icon: BarChart3, label: 'Mission Impact' },
   { icon: ShieldCheck, label: 'Source Verification' },
-  { icon: GitBranch, label: 'Capital Sequence' },
-  { icon: BarChart3, label: 'Readiness Insights' },
   { icon: ClipboardList, label: 'Action Plan' },
   { icon: FolderOpen, label: 'Document Center' },
   { icon: MessageSquare, label: 'Communications' },
@@ -36,12 +34,12 @@ export default function Sidebar() {
       {/* Logo */}
       <div className="flex items-center gap-3 px-5 py-5 border-b border-[hsl(222,30%,14%)]">
         <div className="w-9 h-9 rounded-lg bg-[hsl(174,72%,45%)] flex items-center justify-center">
-          <Shield className="w-5 h-5 text-[hsl(222,47%,4%)]" />
+          <Cross className="w-5 h-5 text-[hsl(222,47%,4%)]" />
         </div>
         <div className="flex flex-col">
           <span className="text-sm font-bold tracking-wide text-white">NSIE</span>
           <span className="text-[10px] uppercase tracking-wider text-[hsl(215,16%,57%)]">
-            Capital Readiness
+            Kingdom Wealth
           </span>
         </div>
       </div>
@@ -73,18 +71,19 @@ export default function Sidebar() {
         </ul>
       </nav>
 
-      {/* Support Card */}
+      {/* Mission Card */}
       <div className="p-4 mx-3 mb-4 rounded-xl bg-[hsl(222,30%,14%)] border border-[hsl(222,30%,18%)]">
         <div className="flex items-center gap-2 mb-2">
-          <Headphones className="w-4 h-4 text-[hsl(174,72%,45%)]" />
-          <span className="text-xs font-semibold text-white">Need support?</span>
+          <Heart className="w-4 h-4 text-rose-400" />
+          <span className="text-xs font-semibold text-white">Church Mission</span>
         </div>
         <p className="text-[11px] text-[hsl(215,16%,57%)] mb-3 leading-relaxed">
-          Our team is here to help.
+          Every income stream fuels the church's mission — outreach, community, and Kingdom impact.
         </p>
-        <button className="w-full text-[11px] font-medium text-[hsl(174,72%,45%)] hover:text-[hsl(174,72%,55%)] transition-colors flex items-center gap-1">
-          Contact support <ChevronRight className="w-3 h-3" />
-        </button>
+        <div className="w-full bg-[hsl(222,30%,10%)] rounded-full h-1.5 mb-2">
+          <div className="bg-[hsl(174,72%,45%)] h-1.5 rounded-full" style={{ width: '68%' }} />
+        </div>
+        <p className="text-[10px] text-[hsl(174,72%,45%)] font-semibold">68% of monthly goal</p>
       </div>
     </aside>
   );
